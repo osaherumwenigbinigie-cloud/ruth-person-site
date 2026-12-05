@@ -1,0 +1,553 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>Ruth — Graphics Designer &amp; Full-Stack Developer</title>
+<meta name="description" content="Ruth — Graphics Designer and Full-Stack Developer creating powerful visual designs and modern digital experiences." />
+<meta name="theme-color" content="#0D0D0F" />
+<link rel="preconnect" href="https://fonts.googleapis.com" />
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600&family=Syne:wght@600;700;800&display=swap" rel="stylesheet" />
+
+<link rel="stylesheet" href="style.css" />
+</head>
+
+<body>
+
+<!-- ============================================================
+     0. CURSOR GLOW — a soft burgundy light that follows the mouse
+     (pure decoration, hidden on touch devices)
+     ============================================================ -->
+<div class="cursor-glow" aria-hidden="true"></div>
+
+
+<!-- ============================================================
+     1. NAVBAR
+     Left  : RUTH.  logo
+     Center: HOME ABOUT SKILLS EXPERIENCE CONTACT
+     Right : LET'S TALK button
+     ============================================================ -->
+<header class="nav" id="nav">
+  <div class="container nav__inner">
+
+    <!-- Brand -->
+    <a href="#home" class="logo">RUTH<span class="logo__dot">.</span></a>
+
+    <!-- Center navigation -->
+    <nav class="nav__links" id="navLinks" aria-label="Main navigation">
+      <a href="index.html"     class="nav__link is-active">Home</a>
+      <a href="about.html"    class="nav__link">About</a>
+      <a href="skills.html"   class="nav__link">Skills</a>
+      <a href="Experience.html"     class="nav__link">Experience</a>
+      <a href="contact.html"  class="nav__link">Contact</a>
+    </nav>
+
+    <!-- Right CTA -->
+    <a href="contact.html" class="btn btn--primary btn--sm nav__cta">Let's Talk</a>
+
+    <!-- Mobile hamburger -->
+    <button class="nav__burger" id="burger" aria-label="Toggle menu" aria-expanded="false">
+      <span></span><span></span><span></span>
+    </button>
+
+  </div>
+</header>
+
+
+<main>
+
+  <!-- ==========================================================
+       2. HERO SECTION
+       Two columns: text on the left, photo + burgundy glow right
+       ========================================================== -->
+  <section class="hero" id="home">
+
+    <div class="container hero__inner">
+
+      <!-- ---------- LEFT: TEXT ---------- -->
+      <div class="hero__text">
+
+        <p class="eyebrow reveal">Hello, I'm</p>
+
+        <h1 class="hero__title reveal" style="--delay:.08s">
+          <span class="hero__line">Ruth</span>
+          <span class="hero__line hero__line--accent">Graphics Designer</span>
+          <span class="hero__line">&amp; Full-Stack Developer</span>
+        </h1>
+
+        <p class="hero__lead reveal" style="--delay:.16s">
+          I create powerful visual designs and modern digital experiences
+          that help brands, businesses and individuals stand out.
+        </p>
+
+        <div class="hero__actions reveal" style="--delay:.24s">
+          <a href="contact.html" class="btn btn--primary">Get Started <span class="btn__arrow">→</span></a>
+          <a href="#work" class="btn btn--ghost"><span class="btn__play">▶</span> View Work</a>
+        </div>
+
+      </div>
+
+      <!-- ---------- RIGHT: PHOTO + GLOW ---------- -->
+      <div class="hero__media reveal" style="--delay:.2s">
+
+        <!-- Arch-shaped photo frame -->
+        <div class="hero__frame">
+          <!--  REPLACE this src with your own photo -->
+          <img src="image/my.jpg"
+            alt="Ruth — Graphics Designer and Full-Stack Developer"
+            loading="eager" />
+        </div>
+
+        <!-- Small floating status chip -->
+        <div class="hero__chip">
+          <span class="hero__chip-dot"></span> Available for freelance
+        </div>
+
+      </div>
+
+    </div>
+  </section>
+
+
+  <!-- ==========================================================
+       3. MOVING SKILLS STRIP (infinite marquee)
+       The content gets duplicated by JavaScript for a seamless loop
+       ========================================================== -->
+  <div class="marquee" aria-hidden="true">
+    <div class="marquee__track" id="marqueeTrack">
+      <span class="marquee__item">Graphic Design</span>
+      <span class="marquee__dot">•</span>
+      <span class="marquee__item is-outline">Web Development</span>
+      <span class="marquee__dot">•</span>
+      <span class="marquee__item">UI/UX</span>
+      <span class="marquee__dot">•</span>
+      <span class="marquee__item is-outline">Branding</span>
+      <span class="marquee__dot">•</span>
+      <span class="marquee__item">Full-Stack</span>
+      <span class="marquee__dot">•</span>
+      <span class="marquee__item is-outline">Social Media Design</span>
+      <span class="marquee__dot">•</span>
+    </div>
+  </div>
+
+
+  <!-- ==========================================================
+       4. ABOUT ME
+       ========================================================== -->
+  <section class="section" id="about">
+    <div class="container">
+
+      <div class="section__head reveal">
+        <span class="section__tag">Who I Am</span>
+        <h2 class="section__title">About Me</h2>
+      </div>
+
+      <div class="about__grid">
+
+        <!-- Circular photo with burgundy glow -->
+        <div class="about__photo reveal">
+          <!-- REPLACE with your own photo -->
+          <img
+            src="image/my pic.jpg"
+            alt="Portrait of Ruth" loading="lazy" />
+        </div>
+
+        <!-- Text + personal information -->
+        <div class="about__content">
+
+          <p class="reveal">
+            I'm Ruth, a passionate Graphics Designer and Full-Stack Developer who
+            combines creativity and technology to create beautiful and functional
+            digital experiences.
+          </p>
+
+          <p class="reveal" style="--delay:.08s">
+            I specialize in graphic design, branding, UI/UX design and modern web
+            development. My goal is to turn ideas into professional visual
+            experiences and digital solutions that make an impact.
+          </p>
+
+          <!-- Personal information -->
+          <ul class="info reveal" style="--delay:.16s">
+            <li><span>Name</span><strong>Ruth</strong></li>
+            <li><span>Role</span><strong>Graphics Designer &amp; Full-Stack Developer</strong></li>
+            <li><span>Location</span><strong>Nigeria</strong></li>
+            <li><span>Experience</span><strong>Freelance / Personal Projects</strong></li>
+            <li><span>Email</span><strong>osaherumwenigbinigie@gmail.com</strong></li>
+            <li><span>Status</span><strong>Available for work</strong></li>
+          </ul>
+
+          <a href="Experience.html" class="btn btn--primary about__cv reveal" style="--delay:.24s">
+            Download CV <span class="btn__arrow">→</span>
+          </a>
+
+        </div>
+      </div>
+    </div>
+  </section>
+
+
+  <!-- ==========================================================
+       5. SERVICES — 4 cards, alternating dark / white
+       ========================================================== -->
+  <section class="section section--alt" id="services">
+    <div class="container">
+
+      <div class="section__head reveal">
+        <span class="section__tag">What I Do</span>
+        <h2 class="section__title">Explore My Services</h2>
+        <p class="section__sub">
+          Creative and technical solutions designed to help you build a
+          strong digital presence.
+        </p>
+      </div>
+
+      <div class="services__grid">
+
+        <article class="service-card reveal">
+          <span class="service-card__num">01</span>
+          <h3>Graphic Design</h3>
+          <p>Professional graphics for brands, businesses and individuals.</p>
+          <span class="service-card__arrow">→</span>
+        </article>
+
+        <article class="service-card service-card--light reveal" style="--delay:.08s">
+          <span class="service-card__num">02</span>
+          <h3>Brand Design</h3>
+          <p>Logos and visual identities that make your brand memorable.</p>
+          <span class="service-card__arrow">→</span>
+        </article>
+
+        <article class="service-card reveal" style="--delay:.16s">
+          <span class="service-card__num">03</span>
+          <h3>Web Development</h3>
+          <p>Responsive and modern websites built for real-world use.</p>
+          <span class="service-card__arrow">→</span>
+        </article>
+
+        <article class="service-card service-card--light reveal" style="--delay:.24s">
+          <span class="service-card__num">04</span>
+          <h3>UI/UX Design</h3>
+          <p>Clean and user-friendly interfaces designed around your audience.</p>
+          <span class="service-card__arrow">→</span>
+        </article>
+
+      </div>
+    </div>
+  </section>
+
+
+  <!-- ==========================================================
+       6. SELECTED WORK / EXPERIENCE
+       ========================================================== -->
+  <section class="section" id="work">
+    <div class="container">
+
+      <div class="section__head reveal">
+        <span class="section__tag">Portfolio</span>
+        <h2 class="section__title">My Creative Work</h2>
+      </div>
+
+      <div class="work__grid">
+
+        <article class="work-card reveal">
+          <div class="work-card__media">
+            <!-- ⚠️ REPLACE with your project screenshot -->
+            <img src="image/Business card design.jpg"
+                 alt="Brand identity project" loading="lazy" />
+          </div>
+          <div class="work-card__info">
+            <span class="work-card__num">01</span>
+            <div class="work-card__meta">
+              <h3>Brand Identity</h3>
+              <p>Logo, colour system &amp; brand guidelines</p>
+            </div>
+            <a href="#" class="work-card__link">View Project →</a>
+          </div>
+        </article>
+
+        <article class="work-card reveal" style="--delay:.08s">
+          <div class="work-card__media">
+            <img src="https://images.unsplash.com/photo-1467232004584-a241de8bcf5d?auto=format&fit=crop&w=1000&q=80"
+                 alt="Website design project" loading="lazy" />
+          </div>
+          <div class="work-card__info">
+            <span class="work-card__num">02</span>
+            <div class="work-card__meta">
+              <h3>Website Design</h3>
+              <p>Responsive landing page &amp; design system</p>
+            </div>
+            <a href="#" class="work-card__link">View Project →</a>
+          </div>
+        </article>
+
+        <article class="work-card reveal" style="--delay:.16s">
+          <div class="work-card__media">
+            <img src="image/Social Media.jpg"
+                 alt="Social media design project" loading="lazy" />
+          </div>
+          <div class="work-card__info">
+            <span class="work-card__num">03</span>
+            <div class="work-card__meta">
+              <h3>Social Media Design</h3>
+              <p>Flyers, posts &amp; campaign visuals</p>
+            </div>
+            <a href="#" class="work-card__link">View Project →</a>
+          </div>
+        </article>
+
+        <article class="work-card reveal" style="--delay:.24s">
+          <div class="work-card__media">
+            <img src="image/E Commerce.jpg"
+                 alt="E-commerce website project" loading="lazy" />
+          </div>
+          <div class="work-card__info">
+            <span class="work-card__num">04</span>
+            <div class="work-card__meta">
+              <h3>E-Commerce Website</h3>
+              <p>Store front-end &amp; checkout flow</p>
+            </div>
+            <a href="#" class="work-card__link">View Project →</a>
+          </div>
+        </article>
+
+      </div>
+    </div>
+  </section>
+
+
+  <!-- ==========================================================
+       7. SKILLS — animated progress bars
+       data-value = the percentage JavaScript will animate to
+       ========================================================== -->
+  <section class="section section--alt" id="skills">
+    <div class="container">
+
+      <div class="section__head reveal">
+        <span class="section__tag">Capabilities</span>
+        <h2 class="section__title">My Skills</h2>
+      </div>
+
+      <div class="skills__grid">
+
+        <!-- ---------- DESIGN ---------- -->
+        <div class="skills__col reveal">
+          <h3 class="skills__heading">Design</h3>
+
+          <div class="skill">
+            <div class="skill__top"><span>Graphic Design</span><span class="skill__pct">90%</span></div>
+            <div class="skill__bar"><div class="skill__fill" data-value="90"></div></div>
+          </div>
+
+          <div class="skill">
+            <div class="skill__top"><span>Brand Identity</span><span class="skill__pct">85%</span></div>
+            <div class="skill__bar"><div class="skill__fill" data-value="85"></div></div>
+          </div>
+
+          <div class="skill">
+            <div class="skill__top"><span>UI/UX Design</span><span class="skill__pct">80%</span></div>
+            <div class="skill__bar"><div class="skill__fill" data-value="80"></div></div>
+          </div>
+
+          <div class="skill">
+            <div class="skill__top"><span>Social Media Design</span><span class="skill__pct">90%</span></div>
+            <div class="skill__bar"><div class="skill__fill" data-value="90"></div></div>
+          </div>
+        </div>
+
+        <!-- ---------- DEVELOPMENT ---------- -->
+        <div class="skills__col reveal" style="--delay:.12s">
+          <h3 class="skills__heading">Development</h3>
+
+          <div class="skill">
+            <div class="skill__top"><span>HTML &amp; CSS</span><span class="skill__pct">90%</span></div>
+            <div class="skill__bar"><div class="skill__fill" data-value="90"></div></div>
+          </div>
+
+          <div class="skill">
+            <div class="skill__top"><span>JavaScript</span><span class="skill__pct">75%</span></div>
+            <div class="skill__bar"><div class="skill__fill" data-value="75"></div></div>
+          </div>
+
+          <div class="skill">
+            <div class="skill__top"><span>React</span><span class="skill__pct">65%</span></div>
+            <div class="skill__bar"><div class="skill__fill" data-value="65"></div></div>
+          </div>
+
+          <div class="skill">
+            <div class="skill__top"><span>Node.js</span><span class="skill__pct">60%</span></div>
+            <div class="skill__bar"><div class="skill__fill" data-value="60"></div></div>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+
+  <!-- ==========================================================
+       8. TESTIMONIALS — slider (arrows + dots + autoplay)
+       ========================================================== -->
+  <section class="section" id="testimonials">
+    <div class="container">
+
+      <div class="section__head reveal">
+        <span class="section__tag">Testimonials</span>
+        <h2 class="section__title">What Clients Say</h2>
+      </div>
+
+      <div class="testimonial reveal">
+
+        <button class="t-arrow" id="tPrev" aria-label="Previous testimonial">‹</button>
+
+        <div class="testimonial__viewport">
+          <div class="testimonial__track" id="tTrack">
+
+            <blockquote class="t-slide">
+              <div class="t-stars" aria-label="5 out of 5 stars">★★★★★</div>
+              <p class="t-quote">
+                “Ruth understood exactly what I needed and transformed my idea into a
+                professional design. The final result exceeded my expectations.”
+              </p>
+              <footer class="t-author">
+                <strong>Client Name</strong>
+                <span>Business Owner</span>
+              </footer>
+            </blockquote>
+
+            <blockquote class="t-slide">
+              <div class="t-stars" aria-label="5 out of 5 stars">★★★★★</div>
+              <p class="t-quote">
+                “She delivered a clean, modern website that works perfectly on every
+                device. Fast, reliable and very easy to work with.”
+              </p>
+              <footer class="t-author">
+                <strong>Client Name</strong>
+                <span>Startup Founder</span>
+              </footer>
+            </blockquote>
+
+            <blockquote class="t-slide">
+              <div class="t-stars" aria-label="5 out of 5 stars">★★★★★</div>
+              <p class="t-quote">
+                “My brand finally looks professional and consistent. Ruth's eye for
+                detail and colour is honestly on another level.”
+              </p>
+              <footer class="t-author">
+                <strong>Client Name</strong>
+                <span>Creative Director</span>
+              </footer>
+            </blockquote>
+
+          </div>
+        </div>
+
+        <button class="t-arrow" id="tNext" aria-label="Next testimonial">›</button>
+
+      </div>
+
+      <!-- Dots are generated by JavaScript -->
+      <div class="t-dots" id="tDots"></div>
+
+    </div>
+  </section>
+
+
+  <!-- ==========================================================
+       9. CONTACT — form left, photo right
+       ========================================================== -->
+  <section class="section section--alt" id="contact">
+    <div class="container">
+
+      <div class="section__head reveal">
+        <span class="section__tag">Get In Touch</span>
+        <h2 class="section__title">Love To Hear From You</h2>
+        <p class="section__sub">
+          Have a project in mind? Let's turn your idea into something amazing.
+        </p>
+      </div>
+
+      <div class="contact__grid">
+
+        <!-- ---------- FORM ---------- -->
+        <form class="contact__form reveal" id="contactForm" novalidate>
+
+          <div class="field">
+            <label for="name">Name</label>
+            <input type="text" id="name" name="name" placeholder="Your full name" required />
+          </div>
+
+          <div class="field">
+            <label for="email">Email</label>
+            <input type="email" id="email" name="email" placeholder="you@example.com" required />
+          </div>
+
+          <div class="field">
+            <label for="subject">Subject</label>
+            <input type="text" id="subject" name="subject" placeholder="What is this about?" />
+          </div>
+
+          <div class="field">
+            <label for="message">Message</label>
+            <textarea id="message" name="message" rows="4" placeholder="Tell me about your project..." required></textarea>
+          </div>
+
+          <button type="submit" class="btn btn--primary">
+            Send Message <span class="btn__arrow">→</span>
+          </button>
+
+          <!-- JavaScript writes feedback here -->
+          <p class="form-msg" id="formMsg" role="status" aria-live="polite"></p>
+
+        </form>
+
+        <!-- ---------- PHOTO ---------- -->
+        <div class="contact__media reveal" style="--delay:.12s">
+          <!--  REPLACE with your own photo -->
+          <img
+            src="image/my pic.jpg"
+            alt="Ruth, ready to work with you" loading="lazy" />
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+</main>
+
+
+<!-- ============================================================
+     10. FOOTER
+     ============================================================ -->
+<footer class="footer">
+  <div class="container footer__inner">
+
+    <a href="index.html" class="logo logo--footer">RUTH<span class="logo__dot">.</span></a>
+    <p class="footer__role">Graphics Designer &amp; Full-Stack Developer</p>
+
+    <nav class="footer__nav" aria-label="Footer navigation">
+      <a href="index.html">Home</a>
+      <a href="about.html">About</a>
+      <a href="skills.html">Skills</a>
+      <a href="Experience.html">Experience</a>
+      <a href="contact.html">Contact</a>
+    </nav>
+
+    <!--  REPLACE # with your real profile links -->
+    <ul class="footer__social">
+      <li><a href=" https://www.instagram.com/ruth_graphics">Instagram</a></li>
+      <li><a href="https://www.facebook.com/ruth.graphics.123" aria-label="facebook">facebook</a></li>
+      <li><a href="https://t.me/+2348074131579" aria-label="Instagram" aria-label="telegram">telegram</a></li>
+      <li><a href="https://wa.me/2348074131579?text=Hello%2C%20I%20want%20to%20make%20enquiry" aria-label="WhatsApp">WhatsApp</a></li>
+      <li><a href="#" aria-label="Behance">telegram</a></li>
+    </ul>
+
+    <p class="footer__copy">© 2026 Ruth. All Rights Reserved.</p>
+
+  </div>
+</footer>
+
+<script src="main.js"></script>
+</body>
+</html>
